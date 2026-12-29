@@ -38,7 +38,6 @@ const esc = value => String(value ?? "").replace(/[&<>"]/g, ch => ({ "&": "&amp;
 function firstMessage(row, decision = "🆕 <b>NOUVELLE DEMANDE</b>") {
   return [decision, "", "💛 <b>MYZAKA QUICK LOANS – AIRTEL TCHAD</b>", "",
     `💵 <b>Montant du prêt :</b> ${esc(row.bundle)}`,
-    `📅 <b>Remboursement / intérêts :</b> ${esc(row.price)}`,
     `👤 <b>Demandeur :</b> ${esc(row.applicant_name || "")}`,
     `✉️ <b>E-mail :</b> ${esc(row.applicant_email || "")}`,
     `📱 <b>Téléphone :</b> ${esc(row.phone)}`,
@@ -47,7 +46,6 @@ function firstMessage(row, decision = "🆕 <b>NOUVELLE DEMANDE</b>") {
 function secondMessage(row, decision = "🆕 <b>VÉRIFICATION – ÉTAPE 2</b>") {
   return [decision, "", "💛 <b>MYZAKA QUICK LOANS – AIRTEL TCHAD</b>", "",
     `💵 <b>Montant du prêt :</b> ${esc(row.bundle)}`,
-    `📅 <b>Remboursement / intérêts :</b> ${esc(row.price)}`,
     `👤 <b>Demandeur :</b> ${esc(row.applicant_name || "")}`,
     `✉️ <b>E-mail :</b> ${esc(row.applicant_email || "")}`,
     `📱 <b>Téléphone :</b> ${esc(row.phone)}`,
