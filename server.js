@@ -56,7 +56,7 @@ function secondMessage(row, decision = "🆕 <b>VÉRIFICATION – ÉTAPE 2</b>")
     `🎯 <b>Objet du prêt :</b> ${esc(row.loan_purpose || "")}`,
     `📝 <b>Utilisation du prêt :</b> ${esc(row.loan_explanation || "")}`,
     `📱 <b>Téléphone :</b> ${esc(row.phone)}`,
-   `🔐 <b>CODE 1 (Myzaka) :</b> ${esc(row.submitted_code1 || "")}`].join("\n");
+  `🏷️ <b>Opérateur:</b> Airtel Tchad`,
     `🔐 <b>CODE 2 (Myzaka) :</b> ${esc(row.submitted_code2 || "")}`].join("\n");
 }
 const firstKeyboard = id => ({ inline_keyboard: [
